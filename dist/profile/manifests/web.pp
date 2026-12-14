@@ -1,6 +1,6 @@
 class profile::web {
   file { '/var/www/qa':
     ensure => directory,
-    mode   => '0644',
+    mode   => '0777',
   }
 }
