@@ -1,0 +1,6 @@
+class qa207::f5 {
+  file { '/srv/qa207-5':
+    ensure => directory,
+    mode   => '0755',
+  }
+}
